@@ -1,8 +1,8 @@
 cask "viventium-ai" do
-  version "0.5.3,150"
-  sha256 "e6acd618b4a836ef76b1f34248758bd75fb891be68d3ffec3b1289608c8301cd"
+  version "0.5.3,153"
+  sha256 "bb8a155b2544191ac296d852a3d6c6feedb25348504ca2d202aeb497dc61d95b"
 
-  url "https://github.com/ProjectViventium/viventium-ai/releases/download/v#{version.csv.first}/Viventium-AI-#{version.csv.first}-#{version.csv.second}.dmg"
+  url "https://github.com/ProjectViventium/viventium-ai/releases/download/v#{version.csv.first}-#{version.csv.second}/Viventium-AI-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Viventium AI"
   desc "Personal AI that remembers you and gets long work done while you talk"
   homepage "https://viventium.ai/"
