@@ -1,6 +1,6 @@
 cask "viventium-ai" do
-  version "0.5.3,157"
-  sha256 "c249fe78bee33ecaba68613a2fbc0015c9d8444ad98cb17d23914f98d63a8652"
+  version "0.5.3,158"
+  sha256 "d39207870c8b3adaacfec3572786bf302fad6ce48cf46e1cfee5781c589a5953"
 
   url "https://github.com/ProjectViventium/viventium-ai/releases/download/v#{version.csv.first}-#{version.csv.second}/Viventium-AI-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Viventium AI"
@@ -23,8 +23,9 @@ cask "viventium-ai" do
       ]
 
   caveats <<~EOS
-    Viventium AI is not signed by Apple yet, so macOS stops its first open once.
-    Open System Settings, then Privacy & Security, click Open Anyway and enter your Mac password.
+    Viventium AI is not signed by Apple yet, so the first time macOS says "Not Opened".
+    Choose Done, not Move to Trash. Then open System Settings, Privacy & Security, click Open Anyway
+    and enter your Mac password.
     After that it opens like any other app.
   EOS
 end
