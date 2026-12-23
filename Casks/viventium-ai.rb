@@ -1,6 +1,6 @@
 cask "viventium-ai" do
-  version "0.5.3,153"
-  sha256 "bb8a155b2544191ac296d852a3d6c6feedb25348504ca2d202aeb497dc61d95b"
+  version "0.5.3,154"
+  sha256 "2cfaeb48a39321f33d9d473c2f0877b53e2d21935de75e221264001e057ceb09"
 
   url "https://github.com/ProjectViventium/viventium-ai/releases/download/v#{version.csv.first}-#{version.csv.second}/Viventium-AI-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Viventium AI"
